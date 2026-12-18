@@ -28,7 +28,7 @@ export const projects = [
     description:
       "Videojuego de terror psicológico con puzzles: quedás atrapada en una oficina maldita buscando escapar. Desarrollado en equipo (Zero Gamers).",
     tags: ["HTML5", "CSS3", "JavaScript", "Figma"],
-    demo: null,
+    demo: "https://taliade.github.io/Nightmare-office/",
     repo: "https://github.com/taliade/Nightmare-office",
   },
   {
@@ -44,7 +44,7 @@ export const projects = [
     description:
       "Proyecto de práctica de maquetación web y animaciones con temática Lego.",
     tags: ["HTML5", "CSS3", "Animaciones"],
-    demo: null,
+    demo: "https://taliade.github.io/lego-talia.io/",
     repo: "https://github.com/taliade/lego-talia.io",
   },
 ];
