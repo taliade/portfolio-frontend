@@ -170,13 +170,13 @@ function ProjectCard({ project }) {
           <Tag key={tag}>{tag}</Tag>
         ))}
       </div>
-      <div className="flex gap-4 pt-1">
+      <div className="flex flex-wrap gap-2.5 pt-2">
         {project.demo && (
           <a
             href={project.demo}
             target="_blank"
             rel="noreferrer"
-            className="text-sm font-semibold text-teal hover:underline dark:text-rose"
+            className="inline-flex items-center gap-1 rounded-lg bg-teal px-3.5 py-2 text-xs font-semibold text-cream shadow-sm shadow-teal/25 transition hover:bg-forest dark:bg-rose dark:text-forest dark:shadow-rose/20 dark:hover:bg-rose/90"
           >
             Ver demo ↗
           </a>
@@ -186,7 +186,7 @@ function ProjectCard({ project }) {
             href={project.repo}
             target="_blank"
             rel="noreferrer"
-            className="text-sm font-semibold text-teal hover:underline dark:text-rose"
+            className="inline-flex items-center gap-1 rounded-lg border border-sage/40 bg-cream/60 px-3.5 py-2 text-xs font-semibold text-forest shadow-sm transition hover:border-sage hover:bg-cream dark:border-sage/30 dark:bg-forest dark:text-cream dark:hover:border-sage/60"
           >
             Código ↗
           </a>
